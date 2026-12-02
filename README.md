@@ -6,4 +6,5 @@ Simulación con avance del tiempo a intervalos constantes (Δt = 1 hora) de bate
 
 ## Contenido
 
-- `docs/Propuesta_Red_Electrica.docx` — propuesta presentada para la aprobación del tema.
+- `docs/Propuesta_Red_Electrica.docx` — propuesta para la aprobación del tema.
+- `docs/reglas-operacion-baterias.md` — borrador de las reglas de carga, descarga y espera de las baterías.
