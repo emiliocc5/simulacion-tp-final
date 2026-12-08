@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "origen": "SINTETICO_NO_OBSERVADO",
+  "origen": "TESORERIA_EXTRACTO",
   "LE": 1000000000.0,
   "TF": 7.610350076103502e-07,
   "TCO_anual": 0.2,
@@ -17,7 +17,7 @@
   "dias_mes": 20,
   "semilla": 20261207,
   "replicas_piloto": 16,
-  "replicas_confirmacion": 80,
+  "replicas_confirmacion": 1500,
   "replicas_estimadas": 1376,
   "tolerancia_PI": 0.5,
   "objetivo_HW_PI": 0.25,
