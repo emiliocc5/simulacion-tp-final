@@ -1,0 +1,23 @@
+{
+  "origen": "SINTETICO_NO_OBSERVADO",
+  "movimientos": 5919,
+  "jornadas": 60,
+  "demoras": 600,
+  "franjas": [
+    "08-12",
+    "12-16",
+    "16-20"
+  ],
+  "limites_min": [
+    0,
+    240,
+    480,
+    720
+  ],
+  "PV_min": 90,
+  "particiones": {
+    "ajuste": 36,
+    "seleccion": 12,
+    "prueba": 12
+  }
+}

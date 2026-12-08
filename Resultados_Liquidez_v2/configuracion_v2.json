@@ -1,0 +1,308 @@
+{
+  "version": 2,
+  "origen": "SINTETICO_NO_OBSERVADO",
+  "LE": 1000000000.0,
+  "TF": 7.610350076103502e-07,
+  "TCO_anual": 0.2,
+  "H": 60.0,
+  "PV_regla": {
+    "q25": 11229806.405000001,
+    "q75": 37123787.370000005,
+    "plazos_min": [
+      180,
+      90,
+      30
+    ]
+  },
+  "dias_mes": 20,
+  "semilla": 20261207,
+  "replicas_piloto": 16,
+  "replicas_confirmacion": 80,
+  "replicas_estimadas": 1376,
+  "tolerancia_PI": 0.5,
+  "objetivo_HW_PI": 0.25,
+  "objetivo_HW_CT": 250000.0,
+  "escenarios": {
+    "referencia_sin_fondeo": {
+      "LI": 400000000.0,
+      "RM": 0,
+      "LF": 0,
+      "UF": 0,
+      "PP": "FIFO",
+      "IR": 30,
+      "reserva": "fija"
+    },
+    "central": {
+      "LI": 400000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 30,
+      "reserva": "fija"
+    },
+    "LI250_FIFO_IR15_fija": {
+      "LI": 250000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 15,
+      "reserva": "fija"
+    },
+    "LI250_FIFO_IR15_dinamica": {
+      "LI": 250000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 15,
+      "reserva": "dinamica"
+    },
+    "LI250_FIFO_IR60_fija": {
+      "LI": 250000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 60,
+      "reserva": "fija"
+    },
+    "LI250_FIFO_IR60_dinamica": {
+      "LI": 250000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 60,
+      "reserva": "dinamica"
+    },
+    "LI250_VENCIMIENTO_IR15_fija": {
+      "LI": 250000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "VENCIMIENTO",
+      "IR": 15,
+      "reserva": "fija"
+    },
+    "LI250_VENCIMIENTO_IR15_dinamica": {
+      "LI": 250000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "VENCIMIENTO",
+      "IR": 15,
+      "reserva": "dinamica"
+    },
+    "LI250_VENCIMIENTO_IR60_fija": {
+      "LI": 250000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "VENCIMIENTO",
+      "IR": 60,
+      "reserva": "fija"
+    },
+    "LI250_VENCIMIENTO_IR60_dinamica": {
+      "LI": 250000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "VENCIMIENTO",
+      "IR": 60,
+      "reserva": "dinamica"
+    },
+    "LI500_FIFO_IR15_fija": {
+      "LI": 500000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 15,
+      "reserva": "fija"
+    },
+    "LI500_FIFO_IR15_dinamica": {
+      "LI": 500000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 15,
+      "reserva": "dinamica"
+    },
+    "LI500_FIFO_IR60_fija": {
+      "LI": 500000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 60,
+      "reserva": "fija"
+    },
+    "LI500_FIFO_IR60_dinamica": {
+      "LI": 500000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 60,
+      "reserva": "dinamica"
+    },
+    "LI500_VENCIMIENTO_IR15_fija": {
+      "LI": 500000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "VENCIMIENTO",
+      "IR": 15,
+      "reserva": "fija"
+    },
+    "LI500_VENCIMIENTO_IR15_dinamica": {
+      "LI": 500000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "VENCIMIENTO",
+      "IR": 15,
+      "reserva": "dinamica"
+    },
+    "LI500_VENCIMIENTO_IR60_fija": {
+      "LI": 500000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "VENCIMIENTO",
+      "IR": 60,
+      "reserva": "fija"
+    },
+    "LI500_VENCIMIENTO_IR60_dinamica": {
+      "LI": 500000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "VENCIMIENTO",
+      "IR": 60,
+      "reserva": "dinamica"
+    },
+    "sens_LI_baja": {
+      "LI": 250000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 30,
+      "reserva": "fija"
+    },
+    "sens_LI_alta": {
+      "LI": 500000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 30,
+      "reserva": "fija"
+    },
+    "sens_RM_baja": {
+      "LI": 400000000.0,
+      "RM": 25000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 30,
+      "reserva": "fija"
+    },
+    "sens_RM_alta": {
+      "LI": 400000000.0,
+      "RM": 150000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 30,
+      "reserva": "fija"
+    },
+    "sens_RM_dinamica": {
+      "LI": 400000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 30,
+      "reserva": "dinamica"
+    },
+    "sens_LF_bajo": {
+      "LI": 400000000.0,
+      "RM": 75000000.0,
+      "LF": 400000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 30,
+      "reserva": "fija"
+    },
+    "sens_LF_alto": {
+      "LI": 400000000.0,
+      "RM": 75000000.0,
+      "LF": 800000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 30,
+      "reserva": "fija"
+    },
+    "sens_UF_bajo": {
+      "LI": 400000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 10000000.0,
+      "PP": "FIFO",
+      "IR": 30,
+      "reserva": "fija"
+    },
+    "sens_UF_alto": {
+      "LI": 400000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 70000000.0,
+      "PP": "FIFO",
+      "IR": 30,
+      "reserva": "fija"
+    },
+    "sens_PP": {
+      "LI": 400000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "VENCIMIENTO",
+      "IR": 30,
+      "reserva": "fija"
+    },
+    "sens_IR_15": {
+      "LI": 400000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 15,
+      "reserva": "fija"
+    },
+    "sens_IR_60": {
+      "LI": 400000000.0,
+      "RM": 75000000.0,
+      "LF": 600000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 60,
+      "reserva": "fija"
+    }
+  },
+  "candidato": "sens_LF_alto",
+  "finalistas": [
+    "referencia_sin_fondeo",
+    "sens_LF_alto",
+    "central",
+    "LI500_VENCIMIENTO_IR15_dinamica"
+  ],
+  "estres_umbral_ME": 110483630.13299994,
+  "estres_umbral_DF": 16.229167900000007,
+  "estres_multiplicador": 1.5,
+  "nota": "Datos generados artificialmente y supuestos hipot\u00e9ticos; no registros extra\u00eddos del Banco Ciudad ni validaci\u00f3n emp\u00edrica; sin arrastre de deuda; CO y CT complementarios a los seis resultados aprobados."
+}
