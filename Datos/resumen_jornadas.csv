@@ -1,4 +1,4 @@
-jornada_simulada,fecha_simulada,cantidad_movimientos,ingresos_ars,egresos_ars,flujo_neto_ars,deficit_acumulado_sin_saldo_inicial_ars,origen
+jornada,fecha,cantidad_movimientos,ingresos_ars,egresos_ars,flujo_neto_ars,deficit_acumulado_sin_saldo_inicial_ars,origen
 1,2026-08-03,113,2512402093.62,1802732139.51,709669954.11,134923632.79,TESORERIA_EXTRACTO
 2,2026-08-04,148,1691899718.32,2261615472.61,-569715754.29,1395870181.02,TESORERIA_EXTRACTO
 3,2026-08-05,83,2661867305.48,2042686808.88,619180496.6,431725190.19,TESORERIA_EXTRACTO
