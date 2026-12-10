@@ -301,6 +301,15 @@
       "PP": "FIFO",
       "IR": 30,
       "reserva": "fija"
+    },
+    "saldo_inicial_1280M_con_reserva_y_fondeo": {
+      "LI": 1280000000,
+      "RM": 75000000.0,
+      "LF": 800000000.0,
+      "UF": 35000000.0,
+      "PP": "FIFO",
+      "IR": 30,
+      "reserva": "fija"
     }
   },
   "candidato": "sens_LF_alto",
