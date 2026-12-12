@@ -1,5 +1,17 @@
 {
   "version": 2,
+  "indicadores": [
+    "CF",
+    "PI",
+    "TPE",
+    "SP",
+    "MP",
+    "FR",
+    "CO",
+    "CT",
+    "MFP"
+  ],
+  "definicion_MFP": "Suma mensual de montos de pagos que incumplen su plazo, una vez por pago; promedio e IC95% entre r\u00e9plicas",
   "origen": "TESORERIA_EXTRACTO",
   "LE": 1000000000.0,
   "TF": 7.610350076103502e-07,
@@ -304,5 +316,5 @@
   "estres_umbral_ME": 110483630.13299994,
   "estres_umbral_DF": 16.229167900000007,
   "estres_multiplicador": 1.5,
-  "nota": "Datos generados artificialmente y supuestos hipot\u00e9ticos; no registros extra\u00eddos del Banco Ciudad ni validaci\u00f3n emp\u00edrica; sin arrastre de deuda; CO y CT complementarios a los seis resultados aprobados."
+  "nota": "Base experimental y supuestos hipot\u00e9ticos; sin datos del Banco Ciudad ni validaci\u00f3n emp\u00edrica; sin arrastre de deuda; CO y CT complementarios a los seis resultados aprobados."
 }
