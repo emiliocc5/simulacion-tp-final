@@ -1,0 +1,13 @@
+# Copias automáticas de Jupyter
+.ipynb_checkpoints/
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# Archivos temporales de Word y PowerPoint mientras están abiertos
+~$*
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
